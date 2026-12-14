@@ -1,0 +1,11 @@
+[package]
+name = "octavius-audio-lab-poc"
+version = "0.1.0"
+edition = "2021"
+description = "Octavius Audio Lab proof-of-concept binary: fixture -> core chain -> WAV/MP3 round-trip"
+publish = false
+
+[dependencies]
+octavius-audio-lab-core = { path = "../../crates/audio-lab-core" }
+soundcraft-dsp = { path = "../../crates/soundcraft-dsp" }
+craft-audio = { path = "../../crates/craft-audio", features = ["decode", "encode", "peaks", "serde"] }
