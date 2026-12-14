@@ -1,0 +1,9 @@
+{
+  "channels": 1,
+  "frameSize": 480,
+  "frames": 288000,
+  "inputSampleRate": 48000,
+  "resampledTo48k": false,
+  "rnnoiseMs": 47,
+  "wienerMs": 30
+}
