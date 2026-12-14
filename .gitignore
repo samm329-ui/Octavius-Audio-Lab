@@ -1,0 +1,25 @@
+# GFXMentor reference extraction — entire folder is local reference only, never tracked
+gfxmentor-clean-extraction/
+
+# Rust build output
+/target/
+
+# Web app dependencies/build/evidence screenshots
+node_modules/
+apps/audio-lab-web/dist/
+apps/audio-lab-web/screenshots/
+
+# Audacity reference source tree, clips and media (local reference only, not tracked)
+Assests/
+*.audacity
+*.aup3
+
+# Audio/video clips used as local reference/test material (not tracked)
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.mp4
+*.mov
+*.mkv
