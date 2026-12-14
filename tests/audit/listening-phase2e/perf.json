@@ -1,0 +1,31 @@
+{
+ "wiener-iso (NR only)": {
+  "wallMsRuns": [
+   980,
+   954
+  ],
+  "secPerMinuteInput": 2.14
+ },
+ "rnnoise-iso (NR only)": {
+  "wallMsRuns": [
+   8150,
+   8092
+  ],
+  "secPerMinuteInput": 18.18
+ },
+ "full-wiener (Candidate C)": {
+  "wallMsRuns": [
+   2377,
+   2316
+  ],
+  "secPerMinuteInput": 5.2
+ },
+ "full-rnnoise (Candidate C)": {
+  "wallMsRuns": [
+   9462,
+   9301
+  ],
+  "secPerMinuteInput": 20.9
+ },
+ "serverPeakWorkingSetMiB": 132.4
+}
