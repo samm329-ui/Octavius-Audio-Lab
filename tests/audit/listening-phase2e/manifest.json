@@ -1,0 +1,129 @@
+{
+ "targetLufs": -14.0,
+ "reproRuns": {
+  "wiener": [
+   {
+    "run": 1,
+    "sha256": "d2df0673e42916f7",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.003506660461426,
+    "truePeakDbExported": -0.9871256947517395,
+    "clicks": 163,
+    "quiet21s": -93.53,
+    "loud20s": -14.24,
+    "peakDbfs": -1.0,
+    "wallMs": 2616,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   },
+   {
+    "run": 2,
+    "sha256": "d2df0673e42916f7",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.003506660461426,
+    "truePeakDbExported": -0.9871256947517395,
+    "clicks": 163,
+    "quiet21s": -93.53,
+    "loud20s": -14.24,
+    "peakDbfs": -1.0,
+    "wallMs": 2782,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   },
+   {
+    "run": 3,
+    "sha256": "d2df0673e42916f7",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.003506660461426,
+    "truePeakDbExported": -0.9871256947517395,
+    "clicks": 163,
+    "quiet21s": -93.53,
+    "loud20s": -14.24,
+    "peakDbfs": -1.0,
+    "wallMs": 2576,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   }
+  ],
+  "rnnoise": [
+   {
+    "run": 1,
+    "sha256": "e2f4a364e7b29c67",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.073246955871582,
+    "truePeakDbExported": -0.9744861721992493,
+    "clicks": 256,
+    "quiet21s": -95.79,
+    "loud20s": -14.09,
+    "peakDbfs": -1.0,
+    "wallMs": 12971,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   },
+   {
+    "run": 2,
+    "sha256": "e2f4a364e7b29c67",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.073246955871582,
+    "truePeakDbExported": -0.9744861721992493,
+    "clicks": 256,
+    "quiet21s": -95.79,
+    "loud20s": -14.09,
+    "peakDbfs": -1.0,
+    "wallMs": 12681,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   },
+   {
+    "run": 3,
+    "sha256": "e2f4a364e7b29c67",
+    "bytes": 10254052,
+    "frames": 1281742,
+    "lufsAfter": -14.073246955871582,
+    "truePeakDbExported": -0.9744861721992493,
+    "clicks": 256,
+    "quiet21s": -95.79,
+    "loud20s": -14.09,
+    "peakDbfs": -1.0,
+    "wallMs": 12335,
+    "lrBalanceDb": -0.001,
+    "samplesAtOrAbove0999": 0
+   }
+  ]
+ },
+ "perfMs": {},
+ "levelMatch": {
+  "A_originalLufs": -11.56840705871582,
+  "A_gainDb": -2.4315929412841797,
+  "D_referenceLufs": -13.842733383178711,
+  "D_gainDb": -0.15726661682128906,
+  "B_lufs": -14.003506660461426,
+  "C_lufs": -14.073246955871582,
+  "method": "constant gain only for A/D to -14.0 LUFS; B/C as exported by full chain (loudness target -14)"
+ },
+ "lengths": {
+  "A": 1281742,
+  "B": 1281742,
+  "C": 1281742,
+  "D": 1281742
+ },
+ "excerpts": {
+  "speech": [
+   18.0,
+   20.5
+  ],
+  "transition": [
+   20.8,
+   22.3
+  ],
+  "noise_only_pause": [
+   21.0,
+   21.5
+  ]
+ }
+}
