@@ -1,0 +1,106 @@
+{
+  "hiss": {
+    "subtract-auto": {
+      "gapReductionDb": 20.6,
+      "speechSnrDb": 25.27,
+      "speechErrDbfs": -38.4,
+      "profileSource": "auto"
+    },
+    "wiener-auto": {
+      "gapReductionDb": 20.64,
+      "speechSnrDb": 25.15,
+      "speechErrDbfs": -38.3,
+      "profileSource": "auto"
+    },
+    "subtract-manual": {
+      "gapReductionDb": 20.6,
+      "speechSnrDb": 25.24,
+      "speechErrDbfs": -38.4,
+      "profileSource": "manual"
+    },
+    "wiener-manual": {
+      "gapReductionDb": 20.64,
+      "speechSnrDb": 25.11,
+      "speechErrDbfs": -38.2,
+      "profileSource": "manual"
+    }
+  },
+  "fan": {
+    "subtract-auto": {
+      "gapReductionDb": 12.83,
+      "speechSnrDb": 10.63,
+      "speechErrDbfs": -23.8,
+      "profileSource": "auto"
+    },
+    "wiener-auto": {
+      "gapReductionDb": 16.61,
+      "speechSnrDb": 10.75,
+      "speechErrDbfs": -23.9,
+      "profileSource": "auto"
+    },
+    "subtract-manual": {
+      "gapReductionDb": 13.45,
+      "speechSnrDb": 10.67,
+      "speechErrDbfs": -23.8,
+      "profileSource": "manual"
+    },
+    "wiener-manual": {
+      "gapReductionDb": 16.63,
+      "speechSnrDb": 10.56,
+      "speechErrDbfs": -23.7,
+      "profileSource": "manual"
+    }
+  },
+  "changing": {
+    "subtract-auto": {
+      "gapReductionDb": 13.01,
+      "speechSnrDb": 22.5,
+      "speechErrDbfs": -35.6,
+      "profileSource": "auto"
+    },
+    "wiener-auto": {
+      "gapReductionDb": 14.68,
+      "speechSnrDb": 23.0,
+      "speechErrDbfs": -36.1,
+      "profileSource": "auto"
+    },
+    "subtract-manual": {
+      "gapReductionDb": 15.46,
+      "speechSnrDb": 22.9,
+      "speechErrDbfs": -36.0,
+      "profileSource": "manual"
+    },
+    "wiener-manual": {
+      "gapReductionDb": 15.54,
+      "speechSnrDb": 22.81,
+      "speechErrDbfs": -35.9,
+      "profileSource": "manual"
+    }
+  },
+  "clean": {
+    "subtract-auto": {
+      "gapReductionDb": null,
+      "speechSnrDb": 43.99,
+      "speechErrDbfs": -57.1,
+      "profileSource": "auto"
+    },
+    "wiener-auto": {
+      "gapReductionDb": null,
+      "speechSnrDb": 44.09,
+      "speechErrDbfs": -57.2,
+      "profileSource": "auto"
+    },
+    "subtract-manual": {
+      "gapReductionDb": null,
+      "speechSnrDb": 43.99,
+      "speechErrDbfs": -57.1,
+      "profileSource": "manual"
+    },
+    "wiener-manual": {
+      "gapReductionDb": null,
+      "speechSnrDb": 44.09,
+      "speechErrDbfs": -57.2,
+      "profileSource": "manual"
+    }
+  }
+}
