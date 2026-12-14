@@ -1,0 +1,182 @@
+{
+ "original": {
+  "lufs": null,
+  "truePeakExported": null,
+  "overallRms": -14.93,
+  "peak": 0.76,
+  "quiet21s": -53.88,
+  "quietEarly": -54.45,
+  "quietLate": -51.67,
+  "loud20sRms": -9.1,
+  "loudBands": {
+   "20-120": -31.4,
+   "120-400": -9.1,
+   "400-1k": -0.7,
+   "1k-3k": -15.6,
+   "3k-7k": -29.7,
+   "7k-12k": -46.4,
+   "12k+": -57.1
+  },
+  "clicks": 0
+ },
+ "rnnoise-only": {
+  "lufs": -11.9262113571167,
+  "truePeakExported": 0.9304068088531494,
+  "overallRms": -15.78,
+  "peak": 0.93,
+  "quiet21s": -77.51,
+  "quietEarly": -70.52,
+  "quietLate": -123.52,
+  "loud20sRms": -9.26,
+  "loudBands": {
+   "20-120": -34.7,
+   "120-400": -8.4,
+   "400-1k": -0.8,
+   "1k-3k": -15.2,
+   "3k-7k": -30.8,
+   "7k-12k": -50.3,
+   "12k+": -60.8
+  },
+  "clicks": 0
+ },
+ "rnnoise+gate": {
+  "lufs": -11.912778854370117,
+  "truePeakExported": 0.9304068088531494,
+  "overallRms": -15.78,
+  "peak": 0.93,
+  "quiet21s": -98.12,
+  "quietEarly": -91.13,
+  "quietLate": -163.91,
+  "loud20sRms": -9.26,
+  "loudBands": {
+   "20-120": -34.7,
+   "120-400": -8.4,
+   "400-1k": -0.8,
+   "1k-3k": -15.2,
+   "3k-7k": -30.8,
+   "7k-12k": -50.3,
+   "12k+": -60.8
+  },
+  "clicks": 0
+ },
+ "hum+rnnoise": {
+  "lufs": -12.079086303710938,
+  "truePeakExported": 0.8097195029258728,
+  "overallRms": -15.97,
+  "peak": 0.79,
+  "quiet21s": -70.4,
+  "quietEarly": -63.41,
+  "quietLate": -122.86,
+  "loud20sRms": -9.32,
+  "loudBands": {
+   "20-120": -34.5,
+   "120-400": -8.9,
+   "400-1k": -0.8,
+   "1k-3k": -15.2,
+   "3k-7k": -30.8,
+   "7k-12k": -50.3,
+   "12k+": -61.1
+  },
+  "clicks": 0
+ },
+ "hum+rnnoise+gate": {
+  "lufs": -12.051850318908691,
+  "truePeakExported": 0.8097195029258728,
+  "overallRms": -15.98,
+  "peak": 0.79,
+  "quiet21s": -95.63,
+  "quietEarly": -88.64,
+  "quietLate": -163.29,
+  "loud20sRms": -9.32,
+  "loudBands": {
+   "20-120": -34.5,
+   "120-400": -8.9,
+   "400-1k": -0.8,
+   "1k-3k": -15.2,
+   "3k-7k": -30.8,
+   "7k-12k": -50.3,
+   "12k+": -61.1
+  },
+  "clicks": 0
+ },
+ "wiener-only": {
+  "lufs": -11.638337135314941,
+  "truePeakExported": 0.7607312202453613,
+  "overallRms": -15.0,
+  "peak": 0.74,
+  "quiet21s": -58.49,
+  "quietEarly": -59.09,
+  "quietLate": -56.27,
+  "loud20sRms": -9.14,
+  "loudBands": {
+   "20-120": -33.2,
+   "120-400": -9.3,
+   "400-1k": -0.7,
+   "1k-3k": -15.8,
+   "3k-7k": -30.7,
+   "7k-12k": -50.3,
+   "12k+": -61.0
+  },
+  "clicks": 0
+ },
+ "hum+wiener+gate": {
+  "lufs": -11.642692565917969,
+  "truePeakExported": 0.8728652596473694,
+  "overallRms": -15.59,
+  "peak": 0.87,
+  "quiet21s": -95.85,
+  "quietEarly": -91.04,
+  "quietLate": -96.36,
+  "loud20sRms": -9.23,
+  "loudBands": {
+   "20-120": -36.9,
+   "120-400": -10.5,
+   "400-1k": -0.5,
+   "1k-3k": -15.7,
+   "3k-7k": -30.5,
+   "7k-12k": -50.4,
+   "12k+": -61.3
+  },
+  "clicks": 0
+ },
+ "full-wiener": {
+  "lufs": -14.003506660461426,
+  "truePeakExported": -0.9871256947517395,
+  "overallRms": -17.85,
+  "peak": -1.0,
+  "quiet21s": -93.53,
+  "quietEarly": -90.06,
+  "quietLate": -92.27,
+  "loud20sRms": -14.24,
+  "loudBands": {
+   "20-120": -37.4,
+   "120-400": -10.0,
+   "400-1k": -0.6,
+   "1k-3k": -14.9,
+   "3k-7k": -30.2,
+   "7k-12k": -50.0,
+   "12k+": -60.9
+  },
+  "clicks": 163
+ },
+ "full-rnnoise": {
+  "lufs": -14.073246955871582,
+  "truePeakExported": -0.9744861721992493,
+  "overallRms": -17.92,
+  "peak": -1.0,
+  "quiet21s": -95.79,
+  "quietEarly": -88.8,
+  "quietLate": -159.3,
+  "loud20sRms": -14.09,
+  "loudBands": {
+   "20-120": -34.3,
+   "120-400": -8.5,
+   "400-1k": -0.9,
+   "1k-3k": -14.4,
+   "3k-7k": -30.2,
+   "7k-12k": -49.3,
+   "12k+": -60.3
+  },
+  "clicks": 256
+ }
+}
