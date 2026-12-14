@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/soundcraft-dsp",
+    "crates/craft-media",
+    "crates/craft-xml",
+    "crates/craft-audio",
+    "crates/audio-lab-core",
+    "apps/audio-lab-poc",
+    "apps/audio-lab-server",
+    "apps/rnnoise-eval",
+]
+
+[profile.dev]
+opt-level = 2
