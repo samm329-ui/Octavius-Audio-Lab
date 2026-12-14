@@ -1,0 +1,90 @@
+{
+ "A_original.wav": {
+  "frames": 1281742,
+  "durationSec": 26.703,
+  "overallRmsDbfs": -17.36,
+  "peakDbfs": -1.67,
+  "quiet21s": -56.31,
+  "quietEarly100ms": -56.88,
+  "quietLate100ms": -54.1,
+  "loud20sRms": -11.53,
+  "loudBands": {
+   "20-120": -31.4,
+   "120-400": -9.1,
+   "400-1k": -0.7,
+   "1k-3k": -15.6,
+   "3k-7k": -29.7,
+   "7k-12k": -46.4,
+   "12k+": -57.1
+  },
+  "lrBalanceDb": -0.0,
+  "lrCorr": 1.0,
+  "dc": 2.269494498843734e-05
+ },
+ "B_wiener_candidateC.wav": {
+  "frames": 1281742,
+  "durationSec": 26.703,
+  "overallRmsDbfs": -17.85,
+  "peakDbfs": -1.0,
+  "quiet21s": -93.53,
+  "quietEarly100ms": -90.06,
+  "quietLate100ms": -92.27,
+  "loud20sRms": -14.24,
+  "loudBands": {
+   "20-120": -37.4,
+   "120-400": -10.0,
+   "400-1k": -0.6,
+   "1k-3k": -14.9,
+   "3k-7k": -30.2,
+   "7k-12k": -50.0,
+   "12k+": -60.9
+  },
+  "lrBalanceDb": -0.001,
+  "lrCorr": 1.0,
+  "dc": 3.0091624303160087e-06
+ },
+ "C_rnnoise_candidateC.wav": {
+  "frames": 1281742,
+  "durationSec": 26.703,
+  "overallRmsDbfs": -17.92,
+  "peakDbfs": -1.0,
+  "quiet21s": -95.79,
+  "quietEarly100ms": -88.8,
+  "quietLate100ms": -159.3,
+  "loud20sRms": -14.09,
+  "loudBands": {
+   "20-120": -34.3,
+   "120-400": -8.5,
+   "400-1k": -0.9,
+   "1k-3k": -14.4,
+   "3k-7k": -30.2,
+   "7k-12k": -49.3,
+   "12k+": -60.3
+  },
+  "lrBalanceDb": -0.001,
+  "lrCorr": 0.9999,
+  "dc": 7.1667139308396035e-06
+ },
+ "D_reference_GFXMentor.wav": {
+  "frames": 1281742,
+  "durationSec": 26.703,
+  "overallRmsDbfs": -17.64,
+  "peakDbfs": -1.27,
+  "quiet21s": -72.41,
+  "quietEarly100ms": -66.56,
+  "quietLate100ms": -76.47,
+  "loud20sRms": -14.44,
+  "loudBands": {
+   "20-120": -36.2,
+   "120-400": -10.9,
+   "400-1k": -0.5,
+   "1k-3k": -15.8,
+   "3k-7k": -33.6,
+   "7k-12k": -64.2,
+   "12k+": -74.5
+  },
+  "lrBalanceDb": -0.0,
+  "lrCorr": 1.0,
+  "dc": 2.0596961260506907e-05
+ }
+}
